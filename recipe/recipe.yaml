@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: vega-lite-cli
-  version: "6.5.0"
+  version: "6.6.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://github.com/vega/vega-lite/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 063de9ac9f99e21da86958c82525680c041e654d9be0a7298ca431452ef2647f
+  sha256: 74e13042832922f12aff1ec4c096ae75e1eafe040778eb6b8f442cbb184771c4
 
 build:
   number: 0
